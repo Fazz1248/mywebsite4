@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWise-Geolocation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WeatherWise-Geolocation</h1>
+        <input type="text" id="location-input" placeholder="Enter location">
+        <button id="get-weather-btn">Get Weather</button>
+        <div class="weather-info">
+            <h2 id="location"></h2>
+            <p id="weather-description"></p>
+            <p id="temperature"></p>
+            <p id="humidity"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="Enter city name" spellcheck="false">
+            <button>Search</button>
+        </div>
+        <div class="weather">
+            <h1 class="temp">--°c</h1>
+            <h2 class="city">Search a City</h2>
+            <div class="details">
+                <div class="col">
+                    <p class="humidity">--%</p>
+                    <p>Humidity</p>
+                </div>
+                <div class="col">
+                    <p class="wind">-- km/h</p>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accurate Local Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+        <div id="loading">Detecting your location...</div>
+        <div id="weather-content" class="hidden">
+            <h2 id="city">Location</h2>
+            <img id="weather-icon" src="" alt="Weather Icon">
+            <h1 id="temp">--°C</h1>
+            <p id="description">Conditions</p>
+            <div class="extra-info">
+                <span>Humidity: <b id="humidity">--%</b></span>
+                <span>Wind: <b id="wind">-- km/h</b></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Location Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Location Tracker</h2>
+        <div id="status">Click the button to find your location</div>
+        
+        <div class="data-box">
+            <p>Latitude: <span id="lat">--</span></p>
+            <p>Longitude: <span id="long">--</span></p>
+            <p>Accuracy: <span id="acc">--</span> meters</p>
+        </div>
+
+        <button id="find-me">Get My Exact Location</button>
+        <div id="map-link-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto-Location Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div id="loader" class="pulse"></div>
+        <h2 id="status">Detecting Location...</h2>
+        
+        <div id="info" class="hidden">
+            <div class="coord-row">
+                <span class="label">Lat:</span>
+                <span id="lat" class="value">--</span>
+            </div>
+            <div class="coord-row">
+                <span class="label">Long:</span>
+                <span id="long" class="value">--</span>
+            </div>
+            <p id="accuracy-msg">Accuracy: <span id="accuracy">--</span>m</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<div class="weather-app">
+    <div class="current-weather">
+        <h2 id="city">Loading...</h2>
+        <div class="main-info">
+            <img id="curr-icon" src="" alt="">
+            <h1 id="curr-temp">--°C</h1>
+        </div>
+        <p id="curr-desc">Fetching local data...</p>
+    </div>
+
+    <div class="forecast-container" id="forecast">
+        </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Weather UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-container">
+        <header>
+            <div class="location">
+                <span class="pulse-dot"></span>
+                <h2 id="city-name">Colombo, LK</h2>
+            </div>
+            <div class="date" id="current-date">Saturday, Jan 17</div>
+        </header>
+
+        <main class="main-display">
+            <div class="weather-visual">
+                <img src="https://openweathermap.org/img/wn/01d@4x.png" id="main-icon" alt="Sunny">
+            </div>
+            <div class="temp-group">
+                <h1 id="temp">28°</h1>
+                <p id="description">Sunny Skies</p>
+            </div>
+        </main>
+
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <span class="icon">💧</span>
+                <div class="data">
+                    <p class="label">Humidity</p>
+                    <p class="val" id="humidity">56%</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <span class="icon">🌬️</span>
+                <div class="data">
+                    <p class="label">Wind Speed</p>
+                    <p class="val" id="wind">8 mph</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <span class="icon">☀️</span>
+                <div class="data">
+                    <p class="label">UV Index</p>
+                    <p class="val">High</p>
+                </div>
+            </div>
+            <div class="metric-card">
+                <span class="icon">👁️</span>
+                <div class="data">
+                    <p class="label">Visibility</p>
+                    <p class="val">10 km</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
